@@ -1,59 +1,325 @@
-
-body,
+@import url(https://fonts.googleapis.com/css?family=Lato:400,700|Oswald);
+@import url(https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css); /*!
+ * Bootstrap v3.3.7 (http://getbootstrap.com)
+ * Copyright 2011-2016 Twitter, Inc.
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)
+ */
+/*! normalize.css v3.0.3 | MIT License | github.com/necolas/normalize.css */
 html {
-  width: 100%;
-  height: 100%; 
+  font-family: sans-serif;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
 }
-
 body {
-  font-family: 'Montserrat', sans-serif;
+  margin: 0;
 }
 
-hr {
-  max-width: 65px;
-  border-width: 3px;
-  border-color: #F05F44; 
+footer, header, main {
+  display: block;
 }
 
-.faded {
-  color: rgba(255, 255, 255, 0.8); 
+template {
+  display: none;
 }
 
-header.startup {
-  background-position: center;
-  background-image: url("header.jpg");
-  background-size: cover;
-  height: 100%;
+a {
+  background-color: transparent;
+}
+a:active, a:hover {
+  outline: 0;
 }
 
-header.startup hr {
-  margin-top: 200px;
-  margin-bottom: 30px; 
-}
-
-header.startup h1 {
-  font-size: 2rem; 
-}
-
-.btn {
+strong {
   font-weight: 700;
-  text-transform: uppercase;
-  border-radius: 300px;
-  font-family: 'Montserrat', sans-serif;
 }
 
-.btn-xl {
-  padding: 1rem 2rem; 
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
 }
 
-.btn-primary {
-  background-color: #F05F44;
-  border-color: #F05F44; }
-
-.btn-primary:hover {
-  background-color: #ee4b08;
-  border-color: #ee4b08;
-  border-width: 5px;
-  cursor: pointer;
+small {
+  font-size: 80%;
 }
+
+img {
+  border: 0;
+}
+
+svg:not(:root) {
+  overflow: hidden;
+}
+
+html {
+  cursor: default;
+}
+
+/*! Source: https://github.com/h5bp/html5-boilerplate/blob/master/src/css/main.css */
+@media print {
+  *, :after, :before {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  a, a:visited {
+    text-decoration: underline;
+  }
+  a[href]:after {
+    content: " (" attr(href) ")";
+  }
+  img {
+    page-break-inside: avoid;
+  }
+  img {
+    max-width: 100% !important;
+  }
+  h2, h3, p {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3 {
+    page-break-after: avoid;
+  }
+}
+*, :after, :before {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+html {
+  font-size: 10px;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  font-family: Lato, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.58;
+  color: #bdc3c7;
+  background-color: #2c3e50;
+}
+a {
+  color: #3498db;
+  text-decoration: none;
+}
+a:focus, a:hover {
+  color: #2980b9;
+  text-decoration: underline;
+}
+a:focus {
+  outline: 5px auto -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+img {
+  vertical-align: middle;
+}
+.img-responsive {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.h1, .h2, .h3, .h5, h1, h2, h3, h5 {
+  font-family: Oswald, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.1;
+  color: #ecf0f1;
+}
+.h1 .small, .h1 small, .h2 .small, .h2 small, .h3 .small, .h3 small,
+.h5 .small, .h5 small, h1 .small, h1 small, h2 .small, h2 small, 
+h3 .small, h3 small, h5 .small, h5 small {
+  font-weight: 400;
+  line-height: 1;
+  color: #777;
+}
+.h1, .h2, .h3, h1, h2, h3 {
+  margin-top: 25px;
+  margin-bottom: 12.5px;
+}
+.h1 .small, .h1 small, .h2 .small, .h2 small, .h3 .small, .h3 small,
+h1 .small, h1 small, h2 .small, h2 small, h3 .small, h3 small {
+  font-size: 65%;
+}
+
+.h5, h5 {
+  margin-top: 12.5px;
+  margin-bottom: 12.5px;
+}
+
+.h5 .small, .h5 small, h5 .small, h5 small {
+  font-size: 75%;
+}
+.h1, h1 {
+  font-size: 63px;
+}
+.h2, h2 {
+  font-size: 27px;
+}
+.h3, h3 {
+  font-size: 20px;
+}
+.h5, h5 {
+  font-size: 18px;
+}
+p {
+  margin: 0 0 12.5px;
+}
+.small, small {
+  font-size: 87%;
+}
+.text-center {
+  text-align: center;
+}
+.container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.container:after, .container:before {
+  content: " ";
+  display: table;
+}
+.container:after {
+  clear: both;
+}
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+.row {
+  margin-left: -15px;
+  margin-right: -15px;
+}
+.row:after, .row:before {
+  content: " ";
+  display: table;
+}
+.row:after {
+  clear: both;
+}
+
+.col-md-4, .col-md-8, .col-xs-12 {
+  position: relative;
+  min-height: 1px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.col-xs-12 {
+  float: left;
+}
+.col-xs-12 {
+  width: 100%;
+}
+@media (min-width: 992px) {
   
+  .col-md-4, .col-md-8 {
+    float: left;
+  }
+  .col-md-4 {
+    width: 33.33333%;
+  }
+  .col-md-8 {
+    width: 66.66667%;
+  }
+}
+@-ms-viewport {
+  width: device-width;
+}
+.white-text-container .fa-icon, .white-text-container a,
+.white-text-container h1, .white-text-container h2, .white-text-container h3,
+.white-text-container h5, .white-text-container p {
+  color: #fff;
+}
+.content-wrapper {
+  position: relative;
+  z-index: 1;
+}
+.section-container {
+  padding: 60px 0 40px;
+}
+.work-experience {
+  margin-bottom: 40px;
+}
+.work-experience:last-of-type {
+  margin-bottom: 0;
+}
+.footer-container {
+  padding: 20px 0 30px;
+}
+.background-color-layer {
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  box-shadow: inset 0 -40px 60px 10px #000;
+  opacity: 0.5 !important;
+  z-index: -1;
+}
+.card {
+  border-radius: 0.25rem;
+  background-color: #34495e;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  margin-bottom: 3rem;
+}
+.card .h2, .card h2 {
+  margin-top: 0;
+  margin-bottom: 40px;
+}
+.card .card-block {
+  padding: 4rem;
+}
+@media (min-width: 992px) {
+  .card .card-block {
+    padding: 6rem;
+  }
+}
+.h5, h5 {
+  font-family: Lato, Helvetica, Arial, sans-serif;
+  font-weight: 700;
+}
+.h5.date-title, h5.date-title {
+  margin-top: 3px;
+  margin-bottom: 20px;
+}
+.h5 a, h5 a {
+  color: #000;
+}
+.h5 a:hover, h5 a:hover {
+  color: #3498db;
+  text-decoration: none;
+}
+.h5 small, h5 small {
+  font-size: 1em;
+}
+.fa-icon {
+  color: #000;
+  width: 32px;
+  height: 32px;
+  display: inline-block;
+  line-height: 29px;
+  font-size: 15px;
+  text-align: center;
+}
+.fa-icon.fa-icon-2x {
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  font-size: 24px;
+}
