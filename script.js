@@ -428,6 +428,19 @@
       { threshold: 0.02, rootMargin: '0px 0px -12px 0px' }
     );
     revealEls.forEach((el) => observer.observe(el));
+
+    // Safety sweep: ensure anything at/above the viewport fold is visible after load
+    setTimeout(() => {
+      const vh = window.innerHeight || document.documentElement.clientHeight || 900;
+      revealEls.forEach((el) => {
+        if (el.classList.contains('is-visible')) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh + 80) {
+          el.classList.add('is-visible');
+          observer.unobserve(el);
+        }
+      });
+    }, 1200);
   }
 
   /* Active Nav Highlight */

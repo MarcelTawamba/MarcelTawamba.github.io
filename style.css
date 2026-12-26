@@ -1338,12 +1338,13 @@ button {
 }
 
 /* Reveal Animation */
-.reveal {
+.js-enabled .reveal {
   opacity: 0;
   transform: translateY(16px);
   transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.js-enabled .reveal.is-visible,
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
