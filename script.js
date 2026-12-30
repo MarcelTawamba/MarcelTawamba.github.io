@@ -83,6 +83,8 @@
         "Integrated custody & fiat/stablecoin on/off-ramps (Blockradar, Circle, Fireblocks, VALR, EasyPay, Flutterwave, Startbutton, Korapay, Yellowcard, Fincra, Toupesu) plus Nuage's Local Rails API and EN/FR i18next wallet flows.",
       exp_nuage_b4:
         'Built event-driven ingestion via Redis Scheduler & Queue, containerized CI/CD deploys (Docker & GitHub Actions), and led App Store/Play Store releases.',
+      exp_nuage_b5:
+        'Published @artery-money/mcp on npm — a local stdio Model Context Protocol (MCP) server exposing 17 scoped read, PIN lifecycle, and sandbox simulation tools for AI coding assistants while hard-excluding withdrawal execution and wallet revocation.',
       exp_prosper_date: 'Jul 2019 – May 2025',
       exp_prosper_role: 'Senior Fullstack Software Engineer',
       exp_prosper_b1:
@@ -223,6 +225,8 @@
         'Intégration des APIs de custody et on/off-ramp fiat/stablecoins (Blockradar, Circle, Fireblocks, VALR, EasyPay, Flutterwave, Startbutton, Korapay, Yellowcard, Fincra, Toupesu), API Local Rails et portefeuille EN/FR i18next.',
       exp_nuage_b4:
         'Pipelines événementiels via Redis Scheduler & Queue, déploiements CI/CD conteneurisés (Docker & GitHub Actions) et pilotage des releases App Store / Play Store.',
+      exp_nuage_b5:
+        'Publication de @artery-money/mcp sur npm — serveur Model Context Protocol (MCP) local en stdio exposant 17 outils scopés (lecture, cycle de vie PIN et simulations sandbox) aux assistants IA tout en excluant strictement les retraits et la révocation de wallets.',
       exp_prosper_date: 'Juil 2019 – Mai 2025',
       exp_prosper_role: 'Senior Fullstack Software Engineer',
       exp_prosper_b1:
