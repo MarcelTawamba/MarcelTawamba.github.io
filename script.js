@@ -28,7 +28,7 @@
       badge_featured: 'Flagship',
       artery_meta: 'Co-Founder & Lead Engineer · B2B Payment Rails',
       artery_desc:
-        'Payment infrastructure connecting global platforms to local cash, card, and bank-app rails — settled to USD/USDC via a single integration. Engineered end-to-end: append-only double-entry ledger, automated SFTP/bank reconciliation, Stytch B2B auth with TOTP 2FA step-up, HMAC-signed webhooks, scoped API keys, self-serve partner sandbox, and staff operations console.',
+        'Payment infrastructure connecting global platforms to local cash, card, and bank-app rails — settled to USD/USDC via a single integration. Engineered end-to-end: append-only double-entry ledger, automated SFTP/bank reconciliation, Stytch B2B auth with TOTP 2FA step-up, HMAC-signed webhooks, scoped API keys, self-serve partner sandbox, published MCP server (@artery-money/mcp), and staff operations console.',
       nuage_meta: 'Co-Founder & Head of Engineering · Global Money Account',
       nuage_desc:
         'Global money account to send, receive, and hold dollars across 100+ countries — combining USD/EUR accounts, USDC rails, local currency on/off-ramps, and a multi-currency React wallet backed by custom APIs.',
@@ -44,6 +44,8 @@
       filter_ai: 'AI & ML',
       filter_web3: 'Web3 & Systems',
       filter_apps: 'Apps',
+      proj_artery_mcp_desc:
+        "Public Model Context Protocol server (@artery-money/mcp) connecting AI coding assistants to Artery's B2B payments API & sandbox simulations, with hard registration-time exclusions on withdrawals and wallet revocation.",
       proj_bounties_desc:
         'Full-stack dApp demonstrating the end-to-end smart contract lifecycle: creating bounties, funding escrow, submitting and approving collateral, and releasing rewards.',
       proj_langgraph_desc:
@@ -166,7 +168,7 @@
       badge_featured: 'Phare',
       artery_meta: 'Co-Fondateur & Lead Engineer · Rails de paiement B2B',
       artery_desc:
-        'Infrastructure de paiement reliant les plateformes mondiales aux rails locaux cash, carte et banque mobile — réglée en USD/USDC via une seule intégration. Conçue de bout en bout : grand livre append-only en partie double, réconciliation SFTP/bancaire automatisée, authentification Stytch B2B avec 2FA TOTP, webhooks HMAC signés, clés API scopées, sandbox partenaire et console opérations.',
+        'Infrastructure de paiement reliant les plateformes mondiales aux rails locaux cash, carte et banque mobile — réglée en USD/USDC via une seule intégration. Conçue de bout en bout : grand livre append-only en partie double, réconciliation SFTP/bancaire automatisée, authentification Stytch B2B avec 2FA TOTP, webhooks HMAC signés, clés API scopées, sandbox partenaire, serveur MCP publié (@artery-money/mcp) et console opérations.',
       nuage_meta: 'Co-Fondateur & Head of Engineering · Compte mondial',
       nuage_desc:
         'Compte financier mondial pour envoyer, recevoir et détenir des dollars dans plus de 100 pays — associant comptes USD/EUR, rails USDC, passerelles en monnaie locale et portefeuille React multi-devises.',
@@ -182,6 +184,8 @@
       filter_ai: 'IA & ML',
       filter_web3: 'Web3 & Systèmes',
       filter_apps: 'Apps',
+      proj_artery_mcp_desc:
+        "Serveur Model Context Protocol public (@artery-money/mcp) reliant les assistants IA à l’API B2B Artery et aux simulations sandbox, avec exclusion stricte des retraits et de la révocation de wallets dès l’enregistrement.",
       proj_bounties_desc:
         'Application décentralisée full-stack illustrant tout le cycle de vie d’un smart contract : création, financement en séquestre, dépôt/validation de livrables et libération des récompenses.',
       proj_langgraph_desc:

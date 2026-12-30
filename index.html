@@ -14,7 +14,7 @@
   <meta property="og:description" content="Architecting financial infrastructure that moves money across borders. Co-Founder at Artery and Nuage Money; previously at Apex Fintech Solutions, Prosper Marketplace, and Goldman Sachs." />
   <meta property="og:image" content="https://marceltawamba.github.io/assets/images/head-shot.jpeg" />
 
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=20261226" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=20261230" />
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-icon-180x180.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,7 +33,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="./style.css?v=20261226" />
+  <link rel="stylesheet" href="./style.css?v=20261230" />
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip_to_content">Skip to content</a>
@@ -213,7 +213,7 @@
             </div>
 
             <p class="card-desc" data-i18n="artery_desc">
-              Payment infrastructure connecting global platforms to local cash, card, and bank-app rails &mdash; settled to USD/USDC via a single integration. Engineered end-to-end: append-only double-entry ledger, automated SFTP/bank reconciliation, Stytch B2B auth with TOTP 2FA step-up, HMAC-signed webhooks, scoped API keys, self-serve partner sandbox, and staff operations console.
+              Payment infrastructure connecting global platforms to local cash, card, and bank-app rails &mdash; settled to USD/USDC via a single integration. Engineered end-to-end: append-only double-entry ledger, automated SFTP/bank reconciliation, Stytch B2B auth with TOTP 2FA step-up, HMAC-signed webhooks, scoped API keys, self-serve partner sandbox, published MCP server (@artery-money/mcp), and staff operations console.
             </p>
 
             <!-- Animated Settlement Architecture Flow -->
@@ -273,6 +273,7 @@
                 <span class="chip">Prisma</span>
                 <span class="chip">React</span>
                 <span class="chip">Docker</span>
+                <span class="chip">MCP</span>
               </div>
               <div class="card-links">
                 <a href="https://artery.money" target="_blank" rel="noopener noreferrer" class="ext-link">
@@ -283,6 +284,9 @@
                 </a>
                 <a href="https://sandbox.artery.money" target="_blank" rel="noopener noreferrer" class="ext-link">
                   sandbox.artery.money <span aria-hidden="true">&#8599;</span>
+                </a>
+                <a href="https://www.npmjs.com/package/@artery-money/mcp" target="_blank" rel="noopener noreferrer" class="ext-link">
+                  @artery-money/mcp <span aria-hidden="true">&#8599;</span>
                 </a>
               </div>
             </div>
@@ -380,6 +384,16 @@
         </div>
 
         <div class="projects-grid" id="projects-grid">
+          <a class="card project-card reveal" data-category="ai" href="https://www.npmjs.com/package/@artery-money/mcp" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-tag project-tag--ai">TypeScript &middot; MCP</span>
+              <span class="project-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+            <h3 class="project-title">Artery B2B MCP Server</h3>
+            <p class="project-desc" data-i18n="proj_artery_mcp_desc">Public Model Context Protocol server (@artery-money/mcp) connecting AI coding assistants to Artery&rsquo;s B2B payments API &amp; sandbox simulations, with hard registration-time exclusions on withdrawals and wallet revocation.</p>
+            <span class="project-repo">npm: @artery-money/mcp</span>
+          </a>
+
           <a class="card project-card reveal" data-category="web3" href="https://github.com/MarcelTawamba/crypto-bounties" target="_blank" rel="noopener noreferrer">
             <div class="project-top">
               <span class="project-tag project-tag--web3">TypeScript &middot; Solidity</span>
@@ -727,6 +741,6 @@
     </div>
   </footer>
 
-  <script src="./script.js?v=20261226"></script>
+  <script src="./script.js?v=20261230"></script>
 </body>
 </html>
