@@ -14,7 +14,7 @@
   <meta property="og:description" content="Architecting financial infrastructure that moves money across borders. Co-Founder at Artery and Nuage Money; previously at Apex Fintech Solutions, Prosper Marketplace, and Goldman Sachs." />
   <meta property="og:image" content="https://marceltawamba.github.io/assets/images/head-shot.jpeg" />
 
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=20261230b" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=20261231a" />
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-icon-180x180.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,7 +33,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="./style.css?v=20261230b" />
+  <link rel="stylesheet" href="./style.css?v=20261231a" />
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip_to_content">Skip to content</a>
@@ -361,6 +361,96 @@
               </div>
             </div>
           </article>
+
+          <!-- Crypto Trust (Build in Public Featured Wide Card) -->
+          <article class="card flagship-card flagship-card--featured accent-cryptotrust reveal">
+            <div class="flagship-top">
+              <div class="brand-lockup">
+                <div class="logo-plate logo-plate--cryptotrust">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-label="Crypto Trust logo" role="img">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="card-title">Crypto Trust</h3>
+                  <span class="mono-meta" data-i18n="cryptotrust_meta">Creator &amp; Principal Architect &middot; Zero-Custody Estate Workflow</span>
+                </div>
+              </div>
+              <span class="role-badge role-badge--emerald" data-i18n="badge_bip">Build in Public</span>
+            </div>
+
+            <p class="card-desc" data-i18n="cryptotrust_desc">
+              White-labeled B2B2C workflow portal bridging legal estate trusts with non-custodial 2-of-3 Safe multi-sig vaults. Built with Go (chi, pgx/v5, sqlc, go-ethereum, fpdf, stripe-go/v81) and React/TypeScript: active zero-custody HTTP secret-scanner middleware blocking BIP-39 mnemonics and private keys before Postgres, browser-side Web Crypto AES-256-GCM hint encryption, server-verified EIP-191 signer proofs &amp; annual check-ins, SHA-256 Exhibit A / Sovereign Recovery Kit PDFs, and tamper-evident CSV/JSON audit exports.
+            </p>
+
+            <!-- Zero-Custody Architecture Flow -->
+            <div class="flow-diagram" aria-label="Crypto Trust zero-custody architecture diagram">
+              <svg viewBox="0 0 680 118" class="flow-svg" role="img" aria-label="Browser Web Crypto to Go Guardrail API to Safe 2-of-3 and SHA-256 Exhibits">
+                <defs>
+                  <linearGradient id="ct-line-1" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#34D399" stop-opacity="0.4" />
+                    <stop offset="100%" stop-color="#0F766E" stop-opacity="0.95" />
+                  </linearGradient>
+                  <linearGradient id="ct-line-2" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#0F766E" stop-opacity="0.95" />
+                    <stop offset="100%" stop-color="#34D399" stop-opacity="0.85" />
+                  </linearGradient>
+                </defs>
+
+                <path d="M186 59 L246 59" stroke="url(#ct-line-1)" stroke-width="2" stroke-dasharray="5 5" class="flow-path" />
+                <path d="M434 59 L494 59" stroke="url(#ct-line-2)" stroke-width="2" stroke-dasharray="5 5" class="flow-path" />
+
+                <circle r="3.5" fill="#34D399" class="flow-pulse">
+                  <animateMotion dur="2.6s" repeatCount="indefinite" path="M186 59 L246 59" />
+                </circle>
+                <circle r="3.5" fill="#0F766E" class="flow-pulse">
+                  <animateMotion dur="2.6s" begin="1.1s" repeatCount="indefinite" path="M434 59 L494 59" />
+                </circle>
+
+                <rect x="8" y="19" width="178" height="80" rx="14" class="flow-node" />
+                <circle cx="28" cy="43" r="4" fill="#34D399" />
+                <text x="40" y="47" class="flow-node-title">Browser Client</text>
+                <text x="24" y="70" class="flow-node-sub">AES-256-GCM + EIP-191</text>
+                <text x="24" y="86" class="flow-node-code">Server-Blind &middot; PBKDF2</text>
+
+                <rect x="246" y="12" width="188" height="94" rx="16" class="flow-node flow-node--emerald" />
+                <circle cx="268" cy="39" r="5" fill="#34D399" />
+                <text x="282" y="43" class="flow-node-title">Go Guardrail API</text>
+                <text x="262" y="66" class="flow-node-sub">Secret Scanner &middot; ecrecover</text>
+                <text x="262" y="84" class="flow-node-code">0 Keys Held &middot; Append-Only</text>
+
+                <rect x="494" y="19" width="178" height="80" rx="14" class="flow-node" />
+                <circle cx="514" cy="43" r="4" fill="#34D399" />
+                <text x="526" y="47" class="flow-node-title">Safe 2-of-3 &amp; PDFs</text>
+                <text x="510" y="70" class="flow-node-sub">Exhibit A &middot; Recovery Kit</text>
+                <text x="510" y="86" class="flow-node-code">SHA-256 &middot; app.safe.global</text>
+              </svg>
+            </div>
+
+            <div class="flagship-bottom">
+              <div class="chip-row">
+                <span class="chip">Go</span>
+                <span class="chip">chi</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">Safe 2-of-3</span>
+                <span class="chip">EIP-191</span>
+                <span class="chip">Web Crypto</span>
+                <span class="chip">React</span>
+              </div>
+              <div class="card-links">
+                <a href="https://github.com/MarcelTawamba/crypto-trust" target="_blank" rel="noopener noreferrer" class="ext-link">
+                  GitHub <span aria-hidden="true">&#8599;</span>
+                </a>
+                <a href="https://github.com/MarcelTawamba/crypto-trust/blob/main/crypto-trust-b2b2c-antigravity-spec.md" target="_blank" rel="noopener noreferrer" class="ext-link">
+                  Architecture Spec <span aria-hidden="true">&#8599;</span>
+                </a>
+                <a href="https://github.com/MarcelTawamba/crypto-trust/blob/main/docs/crypto-trust-ui-walkthrough-guide.pdf" target="_blank" rel="noopener noreferrer" class="ext-link">
+                  Walkthrough PDF <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -392,6 +482,16 @@
             <h3 class="project-title">Artery B2B MCP Server</h3>
             <p class="project-desc" data-i18n="proj_artery_mcp_desc">Public Model Context Protocol server (@artery-money/mcp) connecting AI coding assistants to Artery&rsquo;s B2B payments API &amp; sandbox simulations, with hard registration-time exclusions on withdrawals and wallet revocation.</p>
             <span class="project-repo">npm: @artery-money/mcp</span>
+          </a>
+
+          <a class="card project-card reveal" data-category="web3" href="https://github.com/MarcelTawamba/crypto-trust" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-tag project-tag--web3">Go &middot; Safe 2-of-3 &middot; Web Crypto</span>
+              <span class="project-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+            <h3 class="project-title">Crypto Trust</h3>
+            <p class="project-desc" data-i18n="proj_cryptotrust_desc">Zero-custody B2B2C crypto estate-planning portal in Go and React featuring active BIP-39/private-key HTTP rejection middleware, browser AES-256-GCM encrypted location hints, EIP-191 verified 2-of-3 Safe vaults, annual check-ins, and SHA-256 Exhibit A / Recovery Kit PDFs.</p>
+            <span class="project-repo">MarcelTawamba/crypto-trust</span>
           </a>
 
           <a class="card project-card reveal" data-category="web3" href="https://github.com/MarcelTawamba/crypto-bounties" target="_blank" rel="noopener noreferrer">
@@ -491,6 +591,21 @@
                 <li data-i18n="exp_nuage_b3">Integrated custody &amp; fiat/stablecoin on/off-ramps (Blockradar, Circle, Fireblocks, VALR, EasyPay, Flutterwave, Startbutton, Korapay, Yellowcard, Fincra, Toupesu) plus Nuage&rsquo;s Local Rails API and EN/FR i18next wallet flows.</li>
                 <li data-i18n="exp_nuage_b4">Built event-driven ingestion via Redis Scheduler &amp; Queue, containerized CI/CD deploys (Docker &amp; GitHub Actions), and led App Store/Play Store releases.</li>
                 <li data-i18n="exp_nuage_b5">Published @artery-money/mcp on npm &mdash; a local stdio Model Context Protocol (MCP) server exposing 17 scoped read, PIN lifecycle, and sandbox simulation tools for AI coding assistants while hard-excluding withdrawal execution and wallet revocation.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date" data-i18n="exp_ct_date">Dec 2026 &ndash; Present</div>
+            <div class="timeline-content card">
+              <div class="timeline-head">
+                <h3 class="timeline-role" data-i18n="exp_ct_role">Creator &amp; Principal Architect</h3>
+                <a class="timeline-company" href="https://github.com/MarcelTawamba/crypto-trust" target="_blank" rel="noopener noreferrer">Crypto Trust &middot; Independent Open Source &#8599;</a>
+              </div>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp_ct_b1">Designed a zero-custody Go (chi, pgx/v5, sqlc, go-ethereum) &amp; React B2B2C estate-planning portal with global secret-scanner middleware blocking BIP-39 phrases/private keys, tenant-isolated 11-table PostgreSQL schema, append-only audit triggers, and client-side Web Crypto AES-256-GCM hint encryption.</li>
+                <li data-i18n="exp_ct_b2">Shipped Grantor-Majority 2-of-3 Safe v1.4.1 wizard with server-verified EIP-191 signer proofs, annual check-in challenges &amp; overdue sweep, pure-Go SHA-256 PDF legal exhibits (Exhibit A, Letter of Instruction, Sovereign Recovery Kit), tamper-evident CSV/JSON exports, feature-flagged stripe-go/v81 billing, and distroless Cloud Run packaging.</li>
               </ul>
             </div>
           </li>
@@ -616,6 +731,7 @@
                   <span class="chip">Laravel (Sanctum / Passport)</span>
                   <span class="chip chip--accent">Stytch B2B</span>
                   <span class="chip chip--accent">TOTP 2FA / MFA</span>
+                  <span class="chip chip--accent">Web Crypto (AES-256-GCM)</span>
                   <span class="chip">HMAC Webhooks</span>
                   <span class="chip">gRPC</span>
                 </div>
@@ -662,6 +778,7 @@
                   <span class="chip">Ollama</span>
                   <span class="chip">OpenRouter</span>
                   <span class="chip">Solidity</span>
+                  <span class="chip">Safe{Core} / EIP-191</span>
                   <span class="chip">Hardhat</span>
                   <span class="chip">USDC / Stablecoins</span>
                 </div>
@@ -743,6 +860,6 @@
     </div>
   </footer>
 
-  <script src="./script.js?v=20261230b"></script>
+  <script src="./script.js?v=20261231a"></script>
 </body>
 </html>

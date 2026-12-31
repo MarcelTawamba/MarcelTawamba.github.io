@@ -35,6 +35,10 @@
       jano_meta: 'Principal Engineer · Cross-Border Remittance',
       jano_desc:
         'Cross-border remittance platform and operations console built for reliable multi-currency settlements, KYC/compliance workflows, and real-time partner integrations.',
+      badge_bip: 'Build in Public',
+      cryptotrust_meta: 'Creator & Principal Architect · Zero-Custody Estate Workflow',
+      cryptotrust_desc:
+        'White-labeled B2B2C workflow portal bridging legal estate trusts with non-custodial 2-of-3 Safe multi-sig vaults. Built with Go (chi, pgx/v5, sqlc, go-ethereum, fpdf, stripe-go/v81) and React/TypeScript: active zero-custody HTTP secret-scanner middleware blocking BIP-39 mnemonics and private keys before Postgres, browser-side Web Crypto AES-256-GCM hint encryption, server-verified EIP-191 signer proofs & annual check-ins, SHA-256 Exhibit A / Sovereign Recovery Kit PDFs, and tamper-evident CSV/JSON audit exports.',
 
       projects_kicker: '02 · Open Source & Experiments',
       projects_title: 'Selected Engineering Projects',
@@ -46,6 +50,8 @@
       filter_apps: 'Apps',
       proj_artery_mcp_desc:
         "Public Model Context Protocol server (@artery-money/mcp) connecting AI coding assistants to Artery's B2B payments API & sandbox simulations, with hard registration-time exclusions on withdrawals and wallet revocation.",
+      proj_cryptotrust_desc:
+        'Zero-custody B2B2C crypto estate-planning portal in Go and React featuring active BIP-39/private-key HTTP rejection middleware, browser AES-256-GCM encrypted location hints, EIP-191 verified 2-of-3 Safe vaults, annual check-ins, and SHA-256 Exhibit A / Recovery Kit PDFs.',
       proj_bounties_desc:
         'Full-stack dApp demonstrating the end-to-end smart contract lifecycle: creating bounties, funding escrow, submitting and approving collateral, and releasing rewards.',
       proj_langgraph_desc:
@@ -85,6 +91,12 @@
         'Built event-driven ingestion via Redis Scheduler & Queue, containerized CI/CD deploys (Docker & GitHub Actions), and led App Store/Play Store releases.',
       exp_nuage_b5:
         'Published @artery-money/mcp on npm — a local stdio Model Context Protocol (MCP) server exposing 17 scoped read, PIN lifecycle, and sandbox simulation tools for AI coding assistants while hard-excluding withdrawal execution and wallet revocation.',
+      exp_ct_date: 'Dec 2026 – Present',
+      exp_ct_role: 'Creator & Principal Architect',
+      exp_ct_b1:
+        'Designed a zero-custody Go (chi, pgx/v5, sqlc, go-ethereum) & React B2B2C estate-planning portal with global secret-scanner middleware blocking BIP-39 phrases/private keys, tenant-isolated 11-table PostgreSQL schema, append-only audit triggers, and client-side Web Crypto AES-256-GCM hint encryption.',
+      exp_ct_b2:
+        'Shipped Grantor-Majority 2-of-3 Safe v1.4.1 wizard with server-verified EIP-191 signer proofs, annual check-in challenges & overdue sweep, pure-Go SHA-256 PDF legal exhibits (Exhibit A, Letter of Instruction, Sovereign Recovery Kit), tamper-evident CSV/JSON exports, feature-flagged stripe-go/v81 billing, and distroless Cloud Run packaging.',
       exp_prosper_date: 'Jul 2019 – May 2025',
       exp_prosper_role: 'Senior Fullstack Software Engineer',
       exp_prosper_b1:
@@ -177,6 +189,10 @@
       jano_meta: 'Principal Engineer · Transferts internationaux',
       jano_desc:
         'Plateforme de transfert transfrontalier et console opérationnelle conçues pour des règlements multi-devises fiables, des flux KYC/conformité et des intégrations partenaires en temps réel.',
+      badge_bip: 'Build in Public',
+      cryptotrust_meta: 'Créateur & Principal Architect · Workflows successoraux zéro-custody',
+      cryptotrust_desc:
+        'Portail B2B2C en marque blanche reliant les trusts successoraux juridiques aux coffres multi-sig Safe 2-of-3 non-custodiaux. Conçu avec Go (chi, pgx/v5, sqlc, go-ethereum, fpdf, stripe-go/v81) et React/TypeScript : middleware HTTP secret-scanner bloquant phrases BIP-39 et clés privées avant Postgres, chiffrement navigateur Web Crypto AES-256-GCM, preuves EIP-191 & check-ins annuels vérifiés côté serveur, PDF Exhibit A / Sovereign Recovery Kit hachés en SHA-256 et exports d’audit CSV/JSON.',
 
       projects_kicker: '02 · Open Source & Expérimentations',
       projects_title: 'Projets d’ingénierie sélectionnés',
@@ -188,6 +204,8 @@
       filter_apps: 'Apps',
       proj_artery_mcp_desc:
         "Serveur Model Context Protocol public (@artery-money/mcp) reliant les assistants IA à l’API B2B Artery et aux simulations sandbox, avec exclusion stricte des retraits et de la révocation de wallets dès l’enregistrement.",
+      proj_cryptotrust_desc:
+        'Portail B2B2C de planification successorale crypto zéro-custody en Go et React avec middleware bloquant BIP-39/clés privées, indices chiffrés AES-256-GCM côté navigateur, coffres Safe 2-of-3 vérifiés par EIP-191, check-ins annuels et PDF Exhibit A / Recovery Kit hachés SHA-256.',
       proj_bounties_desc:
         'Application décentralisée full-stack illustrant tout le cycle de vie d’un smart contract : création, financement en séquestre, dépôt/validation de livrables et libération des récompenses.',
       proj_langgraph_desc:
@@ -227,6 +245,12 @@
         'Pipelines événementiels via Redis Scheduler & Queue, déploiements CI/CD conteneurisés (Docker & GitHub Actions) et pilotage des releases App Store / Play Store.',
       exp_nuage_b5:
         'Publication de @artery-money/mcp sur npm — serveur Model Context Protocol (MCP) local en stdio exposant 17 outils scopés (lecture, cycle de vie PIN et simulations sandbox) aux assistants IA tout en excluant strictement les retraits et la révocation de wallets.',
+      exp_ct_date: 'Déc 2026 – Présent',
+      exp_ct_role: 'Créateur & Principal Architect',
+      exp_ct_b1:
+        'Conception d’un portail B2B2C de planification successorale zéro-custody en Go (chi, pgx/v5, sqlc, go-ethereum) & React : middleware secret-scanner bloquant phrases BIP-39/clés privées, schéma PostgreSQL 11 tables isolé par tenant, trigger d’audit append-only et chiffrement client Web Crypto AES-256-GCM.',
+      exp_ct_b2:
+        'Livraison de l’assistant Safe v1.4.1 2-of-3 (Grantor-Majority) avec preuves EIP-191 vérifiées côté serveur, check-ins annuels et sweep d’échéances, moteur PDF Go SHA-256 (Exhibit A, Lettre d’instruction, Sovereign Recovery Kit), exports CSV/JSON, facturation stripe-go/v81 sous feature flag et image distroless Cloud Run.',
       exp_prosper_date: 'Juil 2019 – Mai 2025',
       exp_prosper_role: 'Senior Fullstack Software Engineer',
       exp_prosper_b1:

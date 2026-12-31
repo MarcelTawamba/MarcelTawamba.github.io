@@ -707,6 +707,10 @@ button {
   border-color: rgba(157, 107, 255, 0.45);
 }
 
+.accent-cryptotrust:hover {
+  border-color: rgba(52, 211, 153, 0.5);
+}
+
 .flagship-top {
   display: flex;
   align-items: flex-start;
@@ -747,6 +751,12 @@ button {
   border-color: rgba(157, 107, 255, 0.25);
 }
 
+.logo-plate--cryptotrust {
+  background: rgba(52, 211, 153, 0.14);
+  border-color: rgba(52, 211, 153, 0.32);
+  color: var(--emerald);
+}
+
 .card-title {
   margin: 0 0 2px;
   font-size: 1.35rem;
@@ -779,6 +789,12 @@ button {
   border: 1px solid rgba(232, 51, 74, 0.28);
 }
 
+.role-badge--emerald {
+  background: rgba(52, 211, 153, 0.14);
+  color: var(--emerald);
+  border: 1px solid rgba(52, 211, 153, 0.32);
+}
+
 .card-desc {
   margin: 0;
   color: var(--text-secondary);
@@ -809,6 +825,11 @@ button {
 
 .flow-node--core {
   stroke: rgba(232, 51, 74, 0.55);
+  stroke-width: 1.5;
+}
+
+.flow-node--emerald {
+  stroke: rgba(52, 211, 153, 0.6);
   stroke-width: 1.5;
 }
 
